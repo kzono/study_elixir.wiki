@@ -1,0 +1,10 @@
+2017/05/24 # 関数型言語 Elixir を勉強しよう！
+以前、Haskell に挫折。今再び、関数型言語に挑戦する。Earang を使いやすく改良した（らしい）Elixir.丁度去年日本語の本
+[プログラミングElixir](http://amzn.asia/3uG0N9B)が発売された。今日、買ってきた(^^)
+
+# 開発環境
+Ubuntuに処理系をインストールした。
+
+`$ sudo apt-get install elixir`
+
+簡単にインストールできた。
