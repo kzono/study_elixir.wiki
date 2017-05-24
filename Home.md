@@ -8,3 +8,7 @@ Ubuntuに処理系をインストールした。
 `$ sudo apt-get install elixir`
 
 簡単にインストールできた。
+
+# 参考URL
+[本家](https://elixir-lang.org/)
+[Elixir School](https://elixirschool.com/jp/)
